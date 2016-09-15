@@ -12,13 +12,13 @@ Consumers can apply for any kind of banking experience with the freedom of choos
 
 Consumers API
 
-2. E-Commerce 
+1. E-Commerce 
 
 Online sellers can now sell their products directly to consumer those who wish to purchase on credit from partners thus enabling e-commerce more visibility where customers were earlier leaving because of no-credit
 
 Commerce API
 
-3. Partners 
+1. Partners 
 
 Partners aka Banks, NBFC or financial institution they can use fully automated machine learning enabled customer and loan experience where better customer servicing is done by prediction and deep integration with banking partner  it can be used as a core banking solution otherwise 
 
