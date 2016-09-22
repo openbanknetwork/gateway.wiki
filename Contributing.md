@@ -1,24 +1,22 @@
-Setup
+##Setup
 Fork on GitHub
-Before you do anything else, login/signup on GitHub and fork gateway from the GitHub project.
 
 Clone your fork locally
-If you have git-SCM installed, you now clone your git repo using the following command-line argument where <my-github-name> is your account name on GitHub:
 
-git clone git@github.com:<my-github-name>/opencomparison.git
+git clone git@github.com:<my-github-name>/upscalegateway.git
 
-Installing Pre-Requisite Packages
+###Installing Pre-Requisite Packages
 
-Follow our detailed installation instructions. Please record any difficulties you have and share them with the Upscaletech community via our issue tracker.
+Follow our detailed installation instructions. Please record any difficulties you have and share them with the Upscale Tech community via our issue tracker.
 
-Issues!
-The list of outstanding Upscale Finocial Gateway  feature requests and bugs can be found on our on our GitHub issue tracker. Pick an unassigned issue that you think you can accomplish, add a comment that you are attempting to do it, and shortly your own personal label matching your GitHub ID will be assigned to that issue.
+###Issues!
+The list of outstanding Upscale Gateway  feature requests and bugs can be found on our on our GitHub issue tracker. Pick an unassigned issue that you think you can accomplish, add a comment that you are attempting to do it, and shortly your own personal label matching your GitHub ID will be assigned to that issue.
 
 Feel free to propose issues that aren’t described!
 
-Tips
-starter labeled issues are deemed to be good low-hanging fruit for newcomers to the project, Gateway, or even JAVA.
-doc labeled issues must only touch content in the docs folder.
+###Tips
+For starter labeled issues are deemed to be good low-hanging fruit for newcomers to the project, Gateway, or even JAVA.
+Documents labeled issues must only touch content in the docs folder.
 
 
 Setting up topic branches and generating pull requests
@@ -32,33 +30,35 @@ Also since GitHub pegs and syncs a pull request to a specific branch, it is the 
 
 To create a topic branch, its easiest to use the convenient -b argument to git checkout:
 
-git checkout -b fix-broken-thing
-Switched to a new branch 'fix-broken-thing'
+`git checkout -b fix-broken-thing`
+Switched to a new branch `'fix-broken-thing'`
 You should use a verbose enough name for your branch so it is clear what it is about. Now you can commit your changes and regularly merge in the upstream develop as described below.
 
 When you are ready to generate a pull request, either for preliminary review or for consideration of merging into the project you must first push your local topic branch back up to GitHub:
 
-git push origin fix-broken-thing
+`git push origin fix-broken-thing`
+
 Now when you go to your fork on GitHub, you will see this branch listed under the “Source” tab where it says “Switch Branches”. Go ahead and select your topic branch from this list, and then click the “Pull request” button.
 
 Here you can add a comment about your branch. If this in response to a submitted issue, it is good to put a link to that issue in this initial comment. The repo managers will be notified of your pull request and it will be reviewed (see below for best practices). Note that you can continue to add commits to your topic branch (and push them up to GitHub) either if you see something that needs changing, or in response to a reviewer’s comments. If a reviewer asks for changes, you do not need to close the pull and reissue it after making changes. Just make the changes locally, push them to GitHub, then add a comment to the discussion section of the pull request.
 
 Pull upstream changes into your fork regularly
-Gateway  is advancing quickly. It is, therefore, critical that you pull upstream changes from developing into your fork on a regular basis. Nothing is worse than putting in days of hard work into a pull request only to have it rejected because it has diverged too far from developing.
+
+Upscale Gateway  is advancing quickly. It is, therefore, critical that you pull upstream changes from developing into your fork on a regular basis. Nothing is worse than putting in days of hard work into a pull request only to have it rejected because it has diverged too far from developing.
 
 To pull in upstream changes:
 
-git remote add upstream https://github.com/opencomparison/opencomparison.git
+`git remote add upstream https://github.com/upscaletech/gateway.git`
 
-git fetch upstream develop
+`git fetch upstream develop`
 
 Check the log to be sure that you actually want the changes, before merging:
 
-git log upstream/develop
+`git log upstream/develop`
 
 Then merge the changes that you fetched:
 
-git merge upstream/develop
+`git merge upstream/develop`
 
 For more info, see http://help.github.com/fork-a-repo/
 
@@ -78,33 +78,28 @@ For now, we use the SpringJUnit4 Test framework (based on integration test).
 
 Also, keep your tests as simple as possible. Complex tests end up requiring their own tests. We would rather see duplicated assertions across test methods then cunning utility methods that magically determine which assertions are needed at a particular stage. Remember: Explicit is better than implicit.
 
-Don’t mix code changes with whitespace cleanup
-If you change two lines of code and correct 200 lines of whitespace issues in a file the diff on that pull request is functionally unreadable and will be rejected. Whitespace cleanups need to be in their own pull request.
 
-Keep your pull requests limited to a single issue
+Keep your pull requests limited to a single issue/feature/bug
+
 Upscale Gateway pull requests should be as small/atomic as possible. Large, wide-sweeping changes in a pull request will be rejected, with comments to isolate the specific code in your pull request. Some examples:
-
 
 Please keep your code as clean and straightforward as possible. 
 
 Furthermore, the pixel shortage is over. We want to see:
 
-package instead of pkg
-grid instead of g
-my_function_that_does_things instead of mftdt
-Test any css/layout changes in multiple browsers
-Any css/layout changes need to be tested in Chrome, Safari, Firefox, IE8, and IE9 across Mac, Linux, and Windows. If it fails on any of those browsers your pull request will be rejected with a note explaining which browsers are not working.
+Small methods with a-sync 
+Proper Docs over Every Method like what do you want to achieve with this method
 
 How pull requests are checked, tested, and done
 First we pull the code into a local branch:
 
-git checkout -b <branch-name> <submitter-github-name
-git pull git://github.com/<submitter-github-name/gateway-twoscoops-project.git develop
+`git checkout -b <branch-name> <submitter-github-name`
+`git pull git://github.com/<submitter-github-name/gateway-twoscoops-project.git develop`
 Then we run the tests:
 
-mvn  test --settings=settings.test
+`mvn  test --settings=settings.test`
 We finish with a merge and push to GitHub:
 
-git checkout develop
-git merge <branch-name>
-git push origin develop
+`git checkout develop`
+`git merge <branch-name>`
+`git push origin develop`
