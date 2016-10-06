@@ -1,7 +1,10 @@
 ![Flowchart](https://docs.google.com/drawings/d/1eCcND_wXWt2q0uP-MN3tSqve55vYVmesQe70rdMl7w8/pub?w=960&h=720)
 
-1. **Ecommerce Seller Link:**
-Ecommerce Links like those from Amazon,Ebay,Flipkart,etc can be opened directly into the App. User will be asked to open the links through Upscale App. Crawler fetches important information from the product page of E-commerce Seller. This Information is displayed on the frontpage which includes Product Cost, Product Images and other product details available on seller’s page.
+> Before using upscale lending gateway API you need to sign up for sandboxing these API's which is available here [Upscale Lending App] (https://app.upscale.co.in)
+
+
+1. **Ecommerce aka Seller:**
+Ecommerce Links like those from Amazon,Ebay,Flipkart,etc can be opened directly into the App. User will be asked to open the links through Upscale App. Merchants POST on upscale Lending gateway checkout page of E-commerce Seller. A merchant can use the gateway login mechanism to authenticate user/consumers or can send data directly from the checkout by using our payment service API.
 
 2. **Product Purchase:**
 Buy With Upscale button will redirect user to Upscale Mobile App or Web App.The product details are obtained from E-Seller.This includes the Product Details and other information related to the buyer i.e. profile details and purchase history.In this mechanism a plugin is to be installed into the E-Seller systems.
@@ -39,8 +42,6 @@ After disbursal of payments from lender’s end; the payments and loan formaliti
 
 
 *Part of Upscale Finocial Package
-
-
 
 
 
